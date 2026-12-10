@@ -1,0 +1,92 @@
+/* ==========================================================================
+   Animations & Scroll-Reveal Transitions
+   ========================================================================== */
+
+@keyframes floatSlow {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0);
+  }
+  50% {
+    transform: translate3d(0, -12px, 0);
+  }
+}
+
+@keyframes floatReverse {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0);
+  }
+  50% {
+    transform: translate3d(0, 10px, 0);
+  }
+}
+
+@keyframes pulseGlow {
+  0% {
+    box-shadow: 0 0 0 0 rgba(45, 212, 191, 0.45);
+  }
+  70% {
+    box-shadow: 0 0 0 8px rgba(45, 212, 191, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(45, 212, 191, 0);
+  }
+}
+
+.hero-orb--blue {
+  animation: floatSlow 9s ease-in-out infinite;
+}
+
+.hero-orb--teal {
+  animation: floatReverse 11s ease-in-out infinite;
+}
+
+.status-dot {
+  animation: pulseGlow 2.6s infinite;
+}
+
+.floating-metric--top {
+  animation: floatSlow 7s ease-in-out infinite;
+}
+
+.floating-metric--bottom {
+  animation: floatReverse 8.5s ease-in-out infinite;
+}
+
+.reveal-item {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 580ms var(--ease-out), transform 580ms var(--ease-out);
+}
+
+.reveal-item.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .hero-orb--blue,
+  .hero-orb--teal,
+  .status-dot,
+  .floating-metric--top,
+  .floating-metric--bottom {
+    animation: none;
+  }
+
+  .reveal-item {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+  }
+}

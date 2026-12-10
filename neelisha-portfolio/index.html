@@ -1,0 +1,686 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Neelisha Fernandes | Backend + Frontend Developer &amp; B.Sc. CS Student</title>
+  <meta
+    name="description"
+    content="Personal developer portfolio of Neelisha Fernandes, Third Year B.Sc. Computer Science student at Christ College Pune (SPPU). Explore software development projects, technical skills, academic achievements, and leadership."
+  />
+  <meta name="author" content="Neelisha Fernandes" />
+  <meta
+    property="og:title"
+    content="Neelisha Fernandes — B.Sc. Computer Science Student | Aspiring Software Developer"
+  />
+  <meta
+    property="og:description"
+    content="Software development, database technologies, AI integration, and Power BI analytics portfolio by Neelisha Fernandes."
+  />
+  <meta property="og:type" content="website" />
+
+  <!-- Inline SVG Favicon -->
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='64' y2='64' gradientUnits='userSpaceOnUse'%3E%3Cstop offset='0%25' stop-color='%2338BDF8'/%3E%3Cstop offset='100%25' stop-color='%232DD4BF'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='%230F172A'/%3E%3Crect x='2' y='2' width='60' height='60' rx='14' fill='none' stroke='url(%23g)' stroke-width='3'/%3E%3Ctext x='50%25' y='55%25' dominant-baseline='middle' text-anchor='middle' font-family='system-ui, sans-serif' font-weight='700' font-size='26' fill='%23F1F5F9'%3ENF%3C/text%3E%3C/svg%3E"
+  />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Modular Stylesheets -->
+  <link rel="stylesheet" href="css/variables.css" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/layout.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- =========================================================
+       1. Navigation Bar
+       ========================================================= -->
+  <header class="site-header" id="site-header">
+    <div class="container nav-container">
+      <a href="#hero" class="brand" aria-label="Neelisha Fernandes Home">
+        <span class="brand-monogram" aria-hidden="true">NF</span>
+        <span class="brand-text">
+          <span class="brand-name">Neelisha Fernandes</span>
+          <span class="brand-role">TYBSc Computer Science</span>
+        </span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#education" class="nav-link">Education</a></li>
+          <li><a href="#readiness" class="nav-link">Internship Focus</a></li>
+          <li><a href="#certifications" class="nav-link">Certifications</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#contact" class="btn btn--primary btn--sm nav-cta">Get In Touch</a>
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+          aria-label="Open navigation menu"
+        >
+          <span class="menu-toggle-line"></span>
+          <span class="menu-toggle-line"></span>
+          <span class="menu-toggle-line"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-backdrop" id="mobile-backdrop" hidden></div>
+  <aside
+    class="mobile-drawer"
+    id="mobile-drawer"
+    aria-label="Mobile Navigation"
+    aria-hidden="true"
+  >
+    <div class="mobile-drawer-header">
+      <span class="brand-name">Navigation</span>
+      <button
+        type="button"
+        class="icon-btn"
+        id="menu-close"
+        aria-label="Close navigation menu"
+      >
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M18 6 6 18" />
+          <path d="m6 6 12 12" />
+        </svg>
+      </button>
+    </div>
+    <ul class="mobile-nav-list">
+      <li><a href="#about" class="mobile-nav-link">About Me</a></li>
+      <li><a href="#skills" class="mobile-nav-link">Technical Skills</a></li>
+      <li><a href="#projects" class="mobile-nav-link">Featured Projects</a></li>
+      <li><a href="#education" class="mobile-nav-link">Education</a></li>
+      <li><a href="#readiness" class="mobile-nav-link">Internship Focus</a></li>
+      <li><a href="#certifications" class="mobile-nav-link">Certifications</a></li>
+      <li><a href="#contact" class="mobile-nav-link mobile-nav-link--cta">Contact</a></li>
+    </ul>
+  </aside>
+
+  <main id="main-content">
+    <!-- =========================================================
+         2. Hero Section
+         ========================================================= -->
+    <section class="hero" id="hero">
+      <div class="hero-bg" aria-hidden="true">
+        <div class="hero-grid-pattern"></div>
+        <div class="hero-orb hero-orb--blue"></div>
+        <div class="hero-orb hero-orb--teal"></div>
+        <div class="hero-orb hero-orb--violet"></div>
+      </div>
+
+      <div class="container hero-grid">
+        <div class="hero-content reveal-item">
+          <div class="hero-eyebrow">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Pune, Maharashtra, India &middot; TYBSc CS (2027 Expected)</span>
+          </div>
+
+          <h1 class="hero-title">Neelisha Fernandes</h1>
+          <p class="hero-headline">
+            B.Sc. Computer Science Student <span class="divider-pipe" aria-hidden="true">|</span> Backend &amp; Frontend Developer
+          </p>
+
+          <div class="hero-intro-block">
+            <p class="hero-intro">
+              Third Year Computer Science undergraduate at Christ College Pune (Savitribai Phule Pune University) building responsive frontend interfaces, Python Flask &amp; Node.js backends, relational database systems, and Power BI analytics.
+            </p>
+            <div class="hero-role-tags" aria-label="Target internship roles">
+              <span class="role-tag">Full-Stack Developer Intern</span>
+              <span class="role-tag">Backend Developer Intern</span>
+              <span class="role-tag">Frontend Developer Intern</span>
+              <span class="role-tag">Data Analyst Intern</span>
+            </div>
+          </div>
+
+          <div class="hero-cta-group">
+            <a href="#projects" class="btn btn--primary btn--lg">
+              <span>Explore Projects</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14" />
+                <path d="m12 5 7 7-7 7" />
+              </svg>
+            </a>
+
+            <button type="button" class="btn btn--outline btn--lg" id="download-resume-btn">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                <polyline points="7 10 12 15 17 10" />
+                <line x1="12" x2="12" y1="15" y2="3" />
+              </svg>
+              <span>Download Resume</span>
+            </button>
+          </div>
+
+          <div class="hero-social-row">
+            <span class="hero-social-label">Profiles:</span>
+            <div class="hero-social-links" id="hero-social-links">
+              <!-- Populated dynamically via js/components.js -->
+            </div>
+          </div>
+        </div>
+
+        <aside class="hero-snapshot reveal-item" data-delay="120" aria-label="Developer Quick Snapshot">
+          <div class="snapshot-card">
+            <div class="snapshot-header">
+              <span class="snapshot-dot" aria-hidden="true"></span>
+              <span class="snapshot-title">Developer Profile</span>
+            </div>
+
+            <dl class="snapshot-list">
+              <div class="snapshot-row">
+                <dt>Degree</dt>
+                <dd>B.Sc. Computer Science (TYBSc)</dd>
+              </div>
+              <div class="snapshot-row">
+                <dt>Institution</dt>
+                <dd>Christ College Pune &middot; SPPU</dd>
+              </div>
+              <div class="snapshot-row">
+                <dt>Focus</dt>
+                <dd>Backend + Frontend Development</dd>
+              </div>
+              <div class="snapshot-row">
+                <dt>Graduation</dt>
+                <dd>2027 (Expected)</dd>
+              </div>
+            </dl>
+
+            <div class="snapshot-metrics">
+              <div class="snapshot-stat">
+                <span class="snapshot-stat-value">9.8</span>
+                <span class="snapshot-stat-label">FY SGPA</span>
+              </div>
+              <div class="snapshot-stat">
+                <span class="snapshot-stat-value">9.5</span>
+                <span class="snapshot-stat-label">SY SGPA</span>
+              </div>
+              <div class="snapshot-stat">
+                <span class="snapshot-stat-value">3</span>
+                <span class="snapshot-stat-label">Projects</span>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         3. About Me Section
+         ========================================================= -->
+    <section class="section section--elevated" id="about">
+      <div class="container">
+        <div class="about-layout">
+          <div class="about-narrative reveal-item">
+            <div class="section-header">
+              <span class="section-eyebrow">About Me</span>
+              <h2 class="section-title">Building practical software with strong computer science fundamentals.</h2>
+            </div>
+
+            <div class="about-card-quote">
+              <p class="about-text">
+                I am a Third Year B.Sc. Computer Science student at Christ College Pune with a strong academic record and a keen interest in software development and emerging technologies. I enjoy building practical applications, working with databases, exploring AI-powered solutions and creating meaningful data visualizations. Through academic projects and technical learning, I continue to strengthen my programming, problem-solving and development skills. I am eager to gain practical industry experience and contribute to innovative technology projects.
+              </p>
+            </div>
+          </div>
+
+          <div class="about-highlights reveal-item" data-delay="100">
+            <article class="highlight-card">
+              <div class="highlight-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 10v6M2 10l10-5 10 5-10 5z" />
+                  <path d="M6 12v5c3 3 9 3 12 0v-5" />
+                </svg>
+              </div>
+              <h3 class="highlight-title">Academic Track</h3>
+              <p class="highlight-text">B.Sc. Computer Science (TYBSc) at Christ College Pune, Savitribai Phule Pune University (2024&ndash;2027 Expected).</p>
+            </article>
+
+            <article class="highlight-card">
+              <div class="highlight-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="8" r="6" />
+                  <path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11" />
+                </svg>
+              </div>
+              <h3 class="highlight-title">Top Academic Rank</h3>
+              <p class="highlight-text">First Year SGPA 9.8 &amp; Second Year SGPA 9.5 &mdash; topped both academic years.</p>
+            </article>
+
+            <article class="highlight-card">
+              <div class="highlight-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="16 18 22 12 16 6" />
+                  <polyline points="8 6 2 12 8 18" />
+                </svg>
+              </div>
+              <h3 class="highlight-title">Development Focus</h3>
+              <p class="highlight-text">Full-stack web apps, Flask &amp; Node.js backends, SQL/PostgreSQL/SQLite databases, and Gemini API workflows.</p>
+            </article>
+
+            <article class="highlight-card">
+              <div class="highlight-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M3 3v18h18" />
+                  <path d="m19 9-5 5-4-4-3 3" />
+                </svg>
+              </div>
+              <h3 class="highlight-title">Data &amp; Problem Solving</h3>
+              <p class="highlight-text">Microsoft Power BI visualization and multi-indicator dataset exploration backed by consistent analytical discipline.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         4. Technical Skills Section
+         ========================================================= -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-header reveal-item">
+          <span class="section-eyebrow">Technical Skills</span>
+          <h2 class="section-title">Languages, Frameworks, Databases &amp; Tools</h2>
+          <p class="section-subtitle">
+            Core technologies across software development, relational databases, data analytics, and engineering tooling.
+          </p>
+        </div>
+
+        <div class="skills-grid" id="skills-grid">
+          <!-- Rendered dynamically from js/portfolio-data.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         5. Featured Projects Section (Exactly 3 Projects)
+         ========================================================= -->
+    <section class="section section--elevated" id="projects">
+      <div class="container">
+        <div class="section-header-row reveal-item">
+          <div class="section-header">
+            <span class="section-eyebrow">Featured Projects</span>
+            <h2 class="section-title">Selected Software &amp; Analytics Work</h2>
+            <p class="section-subtitle">
+              Three focused projects spanning AI-powered web development, academic systems, and Microsoft Power BI analytics. Click any card to inspect full details and screenshot slots.
+            </p>
+          </div>
+
+          <div class="project-filters" role="tablist" aria-label="Filter projects">
+            <button type="button" class="filter-btn is-active" data-filter="all" role="tab" aria-selected="true">All (3)</button>
+            <button type="button" class="filter-btn" data-filter="web-ai" role="tab" aria-selected="false">Web &amp; AI</button>
+            <button type="button" class="filter-btn" data-filter="academic" role="tab" aria-selected="false">Academic</button>
+            <button type="button" class="filter-btn" data-filter="analytics" role="tab" aria-selected="false">Power BI</button>
+          </div>
+        </div>
+
+        <div class="projects-grid" id="projects-grid">
+          <!-- Rendered dynamically from js/portfolio-data.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         6. Education Section
+         ========================================================= -->
+    <section class="section" id="education">
+      <div class="container">
+        <div class="section-header reveal-item">
+          <span class="section-eyebrow">Education</span>
+          <h2 class="section-title">Academic Credentials</h2>
+          <p class="section-subtitle">
+            Pursuing undergraduate Computer Science studies at Christ College Pune under Savitribai Phule Pune University.
+          </p>
+        </div>
+
+        <div class="education-timeline reveal-item" data-delay="80">
+          <article class="education-card">
+            <div class="education-timeline-marker" aria-hidden="true"></div>
+            <div class="education-card-header">
+              <div>
+                <span class="education-status-pill">2024&ndash;2027 (Expected) &middot; Third Year (TYBSc)</span>
+                <h3 class="education-degree">B.Sc. Computer Science</h3>
+                <p class="education-institution">Christ College Pune &middot; Savitribai Phule Pune University</p>
+              </div>
+              <div class="education-meta">
+                <span class="education-location">Pune, Maharashtra, India</span>
+                <span class="education-topper-badge">Topped Both Academic Years</span>
+              </div>
+            </div>
+
+            <div class="education-scores" aria-label="Academic SGPA records">
+              <div class="score-box">
+                <span class="score-label">First Year SGPA</span>
+                <span class="score-value">9.8</span>
+                <span class="score-note">Academic Rank: Topper</span>
+              </div>
+              <div class="score-box">
+                <span class="score-label">Second Year SGPA</span>
+                <span class="score-value">9.5</span>
+                <span class="score-note">Academic Rank: Topper</span>
+              </div>
+              <div class="score-box score-box--muted">
+                <span class="score-label">Graduation</span>
+                <span class="score-value score-value--pending">2027</span>
+                <span class="score-note">Expected &middot; Adaptable &amp; dedicated learner</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         7. Job & Internship Readiness Section
+         ========================================================= -->
+    <section class="section section--elevated" id="readiness">
+      <div class="container">
+        <div class="section-header-row reveal-item">
+          <div class="section-header">
+            <span class="section-eyebrow">Career &amp; Internship Readiness</span>
+            <h2 class="section-title">Backend + Frontend Engineering Capabilities</h2>
+            <p class="section-subtitle">
+              Practical end-to-end web development and data analytics capabilities tailored for Full-Stack, Backend, Frontend, and Data Analyst internships.
+            </p>
+          </div>
+          <div class="readiness-status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Open to Internships &amp; Entry-Level Roles</span>
+          </div>
+        </div>
+
+        <div class="readiness-grid">
+          <article class="readiness-card reveal-item">
+            <div class="readiness-card-head">
+              <span class="readiness-tag">Backend &amp; APIs</span>
+              <span class="readiness-num">01</span>
+            </div>
+            <h3 class="readiness-title">Server-Side &amp; API Engineering</h3>
+            <p class="readiness-desc">
+              Building structured backend logic, routing, authentication flows, and server-side workflows using Python Flask, Node.js, and Express.js, verified with Postman.
+            </p>
+            <div class="readiness-chips">
+              <span class="tech-tag">Python Flask</span>
+              <span class="tech-tag">Node.js</span>
+              <span class="tech-tag">Express.js</span>
+              <span class="tech-tag">Postman</span>
+            </div>
+          </article>
+
+          <article class="readiness-card reveal-item" data-delay="60">
+            <div class="readiness-card-head">
+              <span class="readiness-tag">Frontend UI</span>
+              <span class="readiness-num">02</span>
+            </div>
+            <h3 class="readiness-title">Responsive Frontend Development</h3>
+            <p class="readiness-desc">
+              Crafting clean, user-friendly web interfaces, interactive forms, admin dashboards, and responsive multi-device layouts with semantic HTML, CSS, and JavaScript.
+            </p>
+            <div class="readiness-chips">
+              <span class="tech-tag">HTML</span>
+              <span class="tech-tag">CSS</span>
+              <span class="tech-tag">JavaScript</span>
+              <span class="tech-tag">UI Workflows</span>
+            </div>
+          </article>
+
+          <article class="readiness-card reveal-item" data-delay="120">
+            <div class="readiness-card-head">
+              <span class="readiness-tag">Data Layer</span>
+              <span class="readiness-num">03</span>
+            </div>
+            <h3 class="readiness-title">Relational Databases &amp; SQL</h3>
+            <p class="readiness-desc">
+              Designing relational schemas, writing SQL queries, and managing persistent application data across PostgreSQL, SQLite, and MySQL using pgAdmin and SQLite Database Browser.
+            </p>
+            <div class="readiness-chips">
+              <span class="tech-tag">PostgreSQL</span>
+              <span class="tech-tag">SQLite</span>
+              <span class="tech-tag">MySQL</span>
+              <span class="tech-tag">SQL</span>
+            </div>
+          </article>
+
+          <article class="readiness-card reveal-item" data-delay="180">
+            <div class="readiness-card-head">
+              <span class="readiness-tag">AI &amp; Analytics</span>
+              <span class="readiness-num">04</span>
+            </div>
+            <h3 class="readiness-title">AI Integration &amp; Power BI Reporting</h3>
+            <p class="readiness-desc">
+              Integrating Gemini API into full-stack web workflows and transforming multi-indicator datasets into interactive Microsoft Power BI dashboards with KPIs and slicers.
+            </p>
+            <div class="readiness-chips">
+              <span class="tech-tag">Gemini API</span>
+              <span class="tech-tag">Microsoft Power BI</span>
+              <span class="tech-tag">KPI Dashboards</span>
+            </div>
+          </article>
+        </div>
+
+        <div class="readiness-banner reveal-item" data-delay="220">
+          <div class="readiness-banner-copy">
+            <h3 class="readiness-banner-title">Target Roles &amp; Interview Readiness</h3>
+            <p class="readiness-banner-text">
+              Strong computer science fundamentals (9.8 FY SGPA &amp; 9.5 SY SGPA), adaptable learning mindset, and hands-on workflow familiarity with VS Code, Eclipse IDE, and GitHub.
+            </p>
+          </div>
+          <div class="readiness-banner-actions">
+            <a href="#projects" class="btn btn--outline btn--sm">Inspect My Code</a>
+            <a href="#contact" class="btn btn--primary btn--sm">Schedule an Interview</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         8. Certifications Section
+         ========================================================= -->
+    <section class="section" id="certifications">
+      <div class="container">
+        <div class="section-header-row reveal-item">
+          <div class="section-header">
+            <span class="section-eyebrow">Certifications &amp; Professional Learning</span>
+            <h2 class="section-title">Verified Credentials &amp; Training</h2>
+            <p class="section-subtitle">
+              Completed technical certifications across IBM SkillsBuild, Red Hat Academy, and Google for Education.
+            </p>
+          </div>
+          <div>
+            <a
+              href="https://www.credly.com/users/neelisha-fernandes"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn--outline btn--sm"
+            >
+              <span>View Badges on Credly</span>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M15 3h6v6" />
+                <path d="M10 14 21 3" />
+                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="certifications-grid" id="certifications-grid">
+          <!-- Rendered dynamically from js/portfolio-data.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         9. Contact Section
+         ========================================================= -->
+    <section class="section section--elevated" id="contact">
+      <div class="container">
+        <div class="contact-wrapper reveal-item">
+          <div class="contact-info">
+            <span class="section-eyebrow">Contact</span>
+            <h2 class="section-title">Let&rsquo;s Connect for Internships &amp; Software Roles</h2>
+            <p class="contact-closing">
+              Open to Full-Stack, Backend, Frontend, and Data Analyst internship opportunities as well as technical interviews. Reach out directly via email, phone, LinkedIn, or the inquiry form.
+            </p>
+
+            <div class="contact-cards" id="contact-cards">
+              <!-- Rendered dynamically from js/portfolio-data.js -->
+            </div>
+
+            <div class="contact-resume-bar">
+              <button type="button" class="btn btn--outline" id="contact-download-resume-btn">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                  <polyline points="7 10 12 15 17 10" />
+                  <line x1="12" x2="12" y1="15" y2="3" />
+                </svg>
+                <span>Download Resume</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="contact-action-panel">
+            <div class="contact-panel-badge">Direct Inquiry</div>
+            <h3 class="contact-panel-title">Send a Message</h3>
+            <p class="contact-panel-text">
+              Fill out your name, email, and message below to compose a direct inquiry.
+            </p>
+
+            <form class="contact-form" id="contact-form" novalidate>
+              <div class="form-group">
+                <label for="sender-name" class="form-label">Name</label>
+                <input
+                  type="text"
+                  id="sender-name"
+                  name="name"
+                  class="form-input"
+                  placeholder="Your full name"
+                  required
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="sender-email" class="form-label">Email</label>
+                <input
+                  type="email"
+                  id="sender-email"
+                  name="email"
+                  class="form-input"
+                  placeholder="you@example.com"
+                  required
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="sender-message" class="form-label">Message</label>
+                <textarea
+                  id="sender-message"
+                  name="message"
+                  rows="4"
+                  class="form-input form-textarea"
+                  placeholder="Share internship opportunities, project ideas, or interview details..."
+                  required
+                ></textarea>
+              </div>
+
+              <button type="submit" class="btn btn--primary btn--full">
+                <span>Send Message</span>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="22" x2="11" y1="2" y2="13" />
+                  <polygon points="22 2 15 22 11 13 2 9 22 2" />
+                </svg>
+              </button>
+              <p class="form-feedback" id="form-feedback" role="status" aria-live="polite"></p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       10. Footer
+       ========================================================= -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-monogram brand-monogram--sm" aria-hidden="true">NF</span>
+        <div>
+          <p class="footer-name">Neelisha Fernandes</p>
+          <p class="footer-meta">B.Sc. Computer Science &middot; Christ College Pune &middot; Pune, Maharashtra, India</p>
+        </div>
+      </div>
+
+      <nav class="footer-nav" aria-label="Footer Navigation">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#readiness">Internship Focus</a>
+        <a href="#certifications">Certifications</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <p class="footer-copy">
+        &copy; <span id="current-year">2026</span> Neelisha Fernandes.
+      </p>
+    </div>
+  </footer>
+
+  <!-- Project Details Modal -->
+  <div class="modal-overlay" id="project-modal" hidden role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-dialog">
+      <button type="button" class="modal-close icon-btn" id="modal-close" aria-label="Close project details">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M18 6 6 18" />
+          <path d="m6 6 12 12" />
+        </svg>
+      </button>
+      <div class="modal-body" id="modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Resume / Placeholder Modal -->
+  <div class="modal-overlay" id="info-modal" hidden role="dialog" aria-modal="true" aria-labelledby="info-modal-title">
+    <div class="modal-dialog modal-dialog--compact">
+      <button type="button" class="modal-close icon-btn" id="info-modal-close" aria-label="Close dialog">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M18 6 6 18" />
+          <path d="m6 6 12 12" />
+        </svg>
+      </button>
+      <div class="modal-body" id="info-modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <!-- Modular Scripts -->
+  <script src="js/portfolio-data.js"></script>
+  <script src="js/components.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

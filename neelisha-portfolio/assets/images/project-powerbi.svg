@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" fill="none">
+  <rect width="640" height="400" fill="#0B1120"/>
+  <rect x="28" y="24" width="584" height="352" rx="16" fill="#0F172A" stroke="#334155" stroke-width="1.5"/>
+
+  <!-- Top Bar -->
+  <rect x="28" y="24" width="584" height="44" rx="16" fill="#1E293B"/>
+  <rect x="28" y="52" width="584" height="16" fill="#1E293B"/>
+  <text x="50" y="51" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#FBBF24">Global Development &amp; Economic Analysis 2023</text>
+  <rect x="454" y="35" width="138" height="22" rx="11" fill="#0B101B" stroke="#334155"/>
+  <text x="523" y="49" text-anchor="middle" font-family="monospace" font-size="8.5" fill="#2DD4BF">WORLD-DATA-2023</text>
+
+  <!-- KPI Tags (Real KPI titles, no invented values) -->
+  <rect x="48" y="84" width="172" height="58" rx="10" fill="#131C31" stroke="#334155"/>
+  <text x="62" y="106" font-family="monospace" font-size="9" fill="#94A3B8">Economic KPIs</text>
+  <text x="62" y="125" font-family="system-ui, sans-serif" font-size="10.5" font-weight="600" fill="#38BDF8">GDP &#183; CPI &#183; Min Wage</text>
+
+  <rect x="234" y="84" width="172" height="58" rx="10" fill="#131C31" stroke="#334155"/>
+  <text x="248" y="106" font-family="monospace" font-size="9" fill="#94A3B8">Health &amp; Education</text>
+  <text x="248" y="125" font-family="system-ui, sans-serif" font-size="10.5" font-weight="600" fill="#2DD4BF">Life Exp &#183; Literacy</text>
+
+  <rect x="420" y="84" width="172" height="58" rx="10" fill="#131C31" stroke="#334155"/>
+  <text x="434" y="106" font-family="monospace" font-size="9" fill="#94A3B8">Environment &amp; Pop</text>
+  <text x="434" y="125" font-family="system-ui, sans-serif" font-size="10.5" font-weight="600" fill="#818CF8">CO2 &#183; Forest &#183; Pop</text>
+
+  <!-- Screenshot Slot -->
+  <rect x="48" y="160" width="338" height="194" rx="12" fill="#131C31" stroke="#475569" stroke-dasharray="5 4"/>
+  <rect x="88" y="256" width="26" height="44" rx="4" fill="#38BDF8" fill-opacity="0.22"/>
+  <rect x="130" y="232" width="26" height="68" rx="4" fill="#2DD4BF" fill-opacity="0.22"/>
+  <rect x="172" y="244" width="26" height="56" rx="4" fill="#818CF8" fill-opacity="0.22"/>
+  <rect x="214" y="220" width="26" height="80" rx="4" fill="#38BDF8" fill-opacity="0.22"/>
+  <rect x="256" y="238" width="26" height="62" rx="4" fill="#2DD4BF" fill-opacity="0.22"/>
+  <rect x="298" y="250" width="26" height="50" rx="4" fill="#818CF8" fill-opacity="0.22"/>
+  <text x="217" y="192" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#F1F5F9">Power BI Dashboard Preview</text>
+  <text x="217" y="330" text-anchor="middle" font-family="monospace" font-size="9" fill="#FBBF24">[Attach powerbi-dashboard.png screenshot]</text>
+
+  <!-- Visual Types Sidebar -->
+  <rect x="402" y="160" width="190" height="194" rx="12" fill="#131C31" stroke="#334155"/>
+  <text x="418" y="188" font-family="system-ui, sans-serif" font-size="11.5" font-weight="700" fill="#F1F5F9">Visualizations Used</text>
+  <text x="418" y="212" font-family="monospace" font-size="9" fill="#CBD5E1">&#8226; Clustered Bar &amp; Column</text>
+  <text x="418" y="232" font-family="monospace" font-size="9" fill="#CBD5E1">&#8226; Stacked Area &amp; Line</text>
+  <text x="418" y="252" font-family="monospace" font-size="9" fill="#CBD5E1">&#8226; Scatter, Donut &amp; Map</text>
+  <text x="418" y="272" font-family="monospace" font-size="9" fill="#CBD5E1">&#8226; Treemap &amp; Funnel</text>
+  <text x="418" y="292" font-family="monospace" font-size="9" fill="#CBD5E1">&#8226; Gauge &amp; Waterfall</text>
+  <text x="418" y="312" font-family="monospace" font-size="9" fill="#2DD4BF">&#8226; Decomposition Tree</text>
+  <text x="418" y="332" font-family="monospace" font-size="9" fill="#38BDF8">&#8226; Country Slicers</text>
+</svg>
